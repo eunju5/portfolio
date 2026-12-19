@@ -26,7 +26,7 @@
      "ai": ["Claude Code"], "url": "https://my-analytics-eap-site2.vercel.app/", "img": "img/w7.png"},
     {"week": 8, "title": "EAP 보고 자동화", "line": "명령 하나로 새 데이터 적재부터 계산 · 숫자 대조 · 게시 · PDF 보고서까지 돌아 총괄PM에게 갈 보고 메일이 나옵니다. 데이터는 합성입니다.",
      "judgment": "숫자 대조가 한 건이라도 어긋난 주는 보내지 않고 만드는 사람에게만 알림. 틀린 보고는 되돌릴 수 없어서 늦게 가는 쪽을 택함.",
-     "ai": ["Claude Code"], "url": "https://my-analytics-eap-site2.vercel.app/", "img": "img/w8.png"}
+     "ai": ["Claude Code"], "url": "https://my-analytics-eap-site2.vercel.app/flow.html", "img": "img/w8.png"}
   ],
   "proposal": null
 }
