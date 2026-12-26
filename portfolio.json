@@ -27,7 +27,7 @@
     {"week": 8, "title": "EAP 보고 자동화", "line": "명령 하나로 새 데이터 적재부터 계산 · 숫자 대조 · 게시 · PDF 보고서까지 돌아 총괄PM에게 갈 보고 메일이 나옵니다. 데이터는 합성입니다.",
      "judgment": "숫자 대조가 한 건이라도 어긋난 주는 보내지 않고 만드는 사람에게만 알림. 틀린 보고는 되돌릴 수 없어서 늦게 가는 쪽을 택함.",
      "ai": ["Claude Code"], "url": "https://my-analytics-eap-site2.vercel.app/flow.html", "img": "img/w8.png"},
-    {"week": 9, "title": "AI 사무실", "line": "디카페인 커피 출시 준비를 AI 에이전트 6명에게 맡겼습니다. 시장조사부터 카피·손익표·영상·검수까지 혼자 돌아갑니다.",
+    {"week": 9, "title": "프로젝트 슬라이드", "line": "AI 활용 프로젝트들을 슬라이드로 정리했습니다.",
      "ai": ["Claude Code"], "url": "https://week9-alpha.vercel.app/", "img": "img/w9.png"}
   ],
   "proposal": null
